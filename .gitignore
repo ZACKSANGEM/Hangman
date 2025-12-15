@@ -1,0 +1,6 @@
+# Byte-code files
+*.pyc
+__pycache__/
+
+# Editor/IDE files
+.vscode/
